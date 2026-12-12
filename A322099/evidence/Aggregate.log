@@ -1,0 +1,3 @@
+'indexed8to6000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'indexed6000to12720' depends on axioms: [propext, Classical.choice, Quot.sound]
+'allIndexed' depends on axioms: [propext, Classical.choice, Quot.sound]

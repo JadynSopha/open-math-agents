@@ -1,0 +1,3 @@
+'Sun.fastDirect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun.fastSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun.complete' depends on axioms: [propext, Classical.choice, Quot.sound]

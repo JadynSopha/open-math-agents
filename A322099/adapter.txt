@@ -1,0 +1,17 @@
+
+theorem Sun.sumPositions (f : ℕ → ℚ) (n : ℕ) :
+    (∑ i ∈ Finset.range n, f i) = ((List.range n).map f).sum := by
+  induction n with
+  | zero => simp
+  | succ n ih =>
+    rw [Finset.sum_range_succ, List.range_succ, List.map_append, List.sum_append, ih]
+    simp
+
+theorem OMA.solution : type_of% @OMA.S_oeis_a322099.main := by
+  intro n hn
+  obtain ⟨f, hi, hs, he, hz⟩ := allIndexed n hn
+  let e : Equiv.Perm (Fin n) := Equiv.ofBijective f ⟨hi, hs⟩
+  refine ⟨e, ?_, ?_⟩
+  · exact he
+  · rw [Sun.sumPositions]
+    exact hz

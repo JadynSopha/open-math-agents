@@ -1,0 +1,8 @@
+PASS 8 endpoints 4 8 exact sum 0
+PASS 258 endpoints 12 258 exact sum 0
+PASS 5999 endpoints 3 5999 exact sum 0
+PASS 6000 endpoints 13 4868 exact sum 0
+PASS 12719 endpoints 13 11052 exact sum 0
+PASS 12720 endpoints 13 4868 exact sum 0
+PASS 19440 endpoints 13 4868 exact sum 0
+PASS 26159 endpoints 13 11052 exact sum 0

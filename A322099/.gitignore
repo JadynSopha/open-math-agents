@@ -1,0 +1,5 @@
+/build/
+/proof/
+/routes.zip
+/__pycache__/
+*.olean
